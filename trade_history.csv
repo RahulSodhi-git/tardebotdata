@@ -507,3 +507,56 @@ open_time,close_time,coin,side,type,strategy,timeframe,leverage,confirmations,ex
 2026-09-06 05:19,2026-09-08 10:10,SUSHIUSDT,LONG,strategy,Parabolic SAR,4h,2,17,,0.2584,0.2321,310.73,-10.18,-19.97,-62.05,hard stop -20% margin
 2026-09-08 13:03,2026-09-08 15:39,AEROUSDT,LONG,strategy,Momentum (ROC-14),4h,5,17,,0.652733,0.6266,277.7,-4.0,-20.02,-55.59,hard stop -20% margin
 2026-09-07 14:26,2026-09-09 06:01,KASUSDT,LONG,strategy,MACD (12/26/9),4h,3,17,,0.03619,0.03545,284.1,-2.04,-6.13,-17.42,signal-flip
+2026-09-09 07:01,2026-09-09 08:44,RAYSOLUSDT,LONG,gainer-partial,gainer,1h,6,50%,16.666666666666668,1.2558,1.4112,,12.37,74.25,99.71,partial-gainer-first-rung
+2026-09-09 08:44,2026-09-09 09:04,USELESSUSDT,LONG,special,special,1h,5,,,0.3303,0.3236,268.53,-2.03,-10.14,-27.24,special stop -10% margin (hard floor)
+2026-09-09 07:01,2026-09-09 09:27,RAYSOLUSDT,LONG,gainer,gainer,1h,6,,,1.2558,1.36,134.29,8.3,48.92,65.7,special stop +50% margin (ladder)
+2026-09-09 09:28,2026-09-09 09:30,IOSTUSDT,LONG,gainer,gainer,1h,5,,,0.001221,0.001171,282.36,-4.13,-20.02,-56.52,special stop -20% margin (hard floor)
+2026-09-09 08:44,2026-09-09 09:41,BTRUSDT,LONG,gainer,gainer,1h,6,,,0.05339,0.05294,269.1,-0.84,-5.06,-13.61,"gainer underwater time-cut (held 57m, rule >=35m, -5% margin)"
+2026-09-09 10:02,2026-09-09 10:12,VVVUSDT,LONG,special,special,1h,5,,,28.012896,27.437,274.81,-2.06,-10.19,-28.0,special stop -10% margin (hard floor)
+2026-09-09 08:44,2026-09-09 11:40,DASHUSDT,LONG,special,special,1h,7,,,65.71,64.75,268.54,-1.46,-10.12,-27.18,special stop -10% margin (hard floor)
+2026-09-09 12:01,2026-09-09 12:33,BIRBUSDT,LONG,gainer,gainer,1h,5,,,0.07099,0.06768,269.08,-4.66,-21.76,-58.56,special stop -20% margin (hard floor)
+2026-09-09 13:02,2026-09-09 13:48,XTZUSDT,LONG,gainer-partial,gainer,1h,7,50%,14.285714285714286,0.2602,0.2695,,3.57,25.02,32.9,partial-gainer-first-rung
+2026-09-09 10:16,2026-09-09 13:53,ATOMUSDT,LONG,special,special,1h,7,,,1.902,1.902,271.84,-0.0,-4.05,-11.01,special stop +0% margin (ladder)
+2026-09-09 13:02,2026-09-09 14:06,XTZUSDT,LONG,gainer,gainer,1h,7,,,0.2602,0.2602,131.49,0.0,-30.91,-40.65,special stop +0% margin (ladder)
+2026-09-09 14:46,2026-09-09 14:46,BULLAUSDT,LONG,gainer-partial,gainer,1h,7,50%,14.285714285714286,0.09914,0.10292,,3.81,26.69,34.81,partial-gainer-first-rung
+2026-09-09 14:46,2026-09-09 14:47,BULLAUSDT,LONG,gainer,gainer,1h,7,,,0.09914,0.11574,130.41,16.74,118.25,154.21,special TP +100% margin
+2026-09-09 15:47,2026-09-09 16:22,MINAUSDT,LONG,gainer,gainer,1h,6,,,0.0928,0.0917,279.53,-1.19,-7.11,-19.88,"gainer underwater time-cut (held 35m, rule >=35m, -7% margin)"
+2026-09-09 16:02,2026-09-09 17:35,IOSTUSDT,LONG,special,special,1h,5,,,0.001362,0.001641,279.47,20.54,102.01,285.09,special TP +100% margin
+2026-09-09 19:46,2026-09-09 19:57,PORTALUSDT,LONG,gainer,gainer,1h,7,,,0.01888,0.01834,306.03,-2.86,-20.02,-61.27,special stop -20% margin (hard floor)
+2026-09-09 13:52,2026-09-09 21:38,NEARUSDT,LONG,special,special,1h,6,,,2.572,2.529,261.92,-1.67,-10.03,-26.27,special stop -10% margin (hard floor)
+2026-09-06 11:23,2026-09-09 22:01,COMPUSDT,LONG,strategy,Awesome Oscillator,4h,1,16,,20.9,19.99,310.09,-4.35,-4.45,-13.8,signal-flip
+2026-09-09 23:36,2026-09-09 23:47,IOSTUSDT,LONG,strategy,Awesome Oscillator,4h,5,17,,0.002141,0.002049,295.58,-4.28,-21.42,-63.3,hard stop -20% margin
+2026-09-08 12:07,2026-09-10 03:21,PROMUSDT,LONG,strategy,Price vs 200 EMA,4h,3,12,,5.959,5.531,276.1,-7.18,-21.8,-60.19,hard stop -20% margin
+2026-09-05 18:49,2026-09-10 14:48,CAKEUSDT,SHORT,strategy,Price vs 200 EMA,4h,3,17,,2.1146,2.1135,1157.39,,-5.0,-57.87,state-desync reconcile (guard)
+2026-09-09 06:31,2026-09-10 15:13,AUSDT,LONG,strategy,Momentum (ROC-14),4h,3,16,,0.0851,0.0794,268.92,-6.7,-20.1,-54.04,hard stop -20% margin
+2026-09-10 18:03,2026-09-10 18:36,MINAUSDT,LONG,strategy,Momentum (ROC-14),4h,5,16,,0.0921,0.0871,273.67,-5.43,-26.94,-73.72,hard stop -20% margin
+2026-09-10 04:03,2026-09-10 19:09,CKBUSDT,LONG,strategy,Awesome Oscillator,4h,3,13,,0.001162,0.001084,283.24,-6.71,-20.14,-57.04,hard stop -20% margin
+2026-09-10 19:21,2026-09-11 03:22,VETUSDT,LONG,strategy,Awesome Oscillator,4h,3,17,,0.008043,0.007508,259.34,-6.65,-19.99,-51.85,closed on exchange
+2026-09-10 22:02,2026-09-11 07:29,RAYSOLUSDT,LONG,strategy,Price vs 200 EMA,4h,3,15,,1.3805,1.6089,258.34,16.54,49.59,128.11,ladder-stop
+2026-09-11 03:36,2026-09-11 12:23,IOSTUSDT,LONG,strategy,Awesome Oscillator,4h,3,10,,0.000948,0.000947,253.2,-0.17,-0.6,-1.52,ladder-stop
+2026-09-11 12:32,2026-09-11 13:34,LSKUSDT,LONG,strategy,Awesome Oscillator,4h,3,17,,0.1365,0.1272,266.17,-6.81,-20.22,-53.82,hard stop -20% margin
+2026-09-11 14:52,2026-09-11 15:00,METUSDT,LONG,special,special,1h,5,,,0.2733,0.2673,260.67,-2.2,-10.25,-26.71,special stop -10% margin (hard floor)
+2026-09-11 14:52,2026-09-11 15:02,LABUSDT,LONG,special,special,1h,5,,,0.05513,0.05397,260.69,-2.1,-10.16,-26.48,special stop -10% margin (hard floor)
+2026-09-08 16:36,2026-09-11 15:58,CYSUSDT,SHORT,strategy,Momentum (ROC-14),4h,3,15,,0.1855,0.1354,270.46,27.01,79.89,216.08,manual close (dashboard)
+2026-09-11 16:30,2026-09-11 16:31,MINAUSDT,LONG,gainer,gainer,1h,6,,,0.1064,0.0911,276.68,-14.38,-17.48,-48.37,special stop -20% margin (hard floor)
+2026-09-11 15:31,2026-09-11 16:36,MAGMAUSDT,LONG,gainer,gainer,1h,6,,,0.25325,0.25112,255.4,-0.84,-5.05,-12.89,"gainer underwater time-cut (held 1h04m, rule >=35m, -5% margin)"
+2026-09-11 17:17,2026-09-11 17:27,BLURUSDT,LONG,gainer,gainer,1h,5,,,0.02114,0.02022,271.12,-4.35,-21.29,-57.71,special stop -20% margin (hard floor)
+2026-09-11 15:54,2026-09-11 17:52,ENAUSDT,LONG,special,special,1h,7,,,0.153,0.1505,255.23,-1.63,-10.07,-25.69,special stop -10% margin (hard floor)
+2026-09-11 15:15,2026-09-11 17:55,NEARUSDT,LONG,special,special,1h,6,,,2.603,2.602,255.09,-0.04,-0.23,-0.59,special stop +0% margin (ladder)
+2026-09-11 18:15,2026-09-11 18:28,RIVERUSDT,LONG,gainer-partial,gainer,1h,6,50%,16.666666666666668,1.236,1.288,,4.21,25.24,33.19,partial-gainer-first-rung
+2026-09-11 18:15,2026-09-11 19:30,RIVERUSDT,LONG,gainer,gainer,1h,6,,,1.236,1.236,131.51,0.0,-0.97,-1.27,special stop +0% margin (ladder)
+2026-09-11 19:32,2026-09-11 20:54,DOGSUSDT,LONG,gainer,gainer,1h,7,,,5.3e-05,5.2e-05,265.85,-1.14,-7.98,-21.22,"gainer underwater time-cut (held 1h22m, rule >=35m, -8% margin)"
+2026-09-11 20:31,2026-09-11 21:15,BEATUSDT,LONG,gainer,gainer,1h,6,,,0.0927,0.09181,265.71,-0.96,-5.76,-15.31,"gainer underwater time-cut (held 43m, rule >=35m, -6% margin)"
+2026-09-12 02:16,2026-09-12 02:22,TREEUSDT,LONG,gainer,gainer,1h,7,,,0.0458,0.0444,263.27,-3.06,-21.4,-56.33,special stop -20% margin (hard floor)
+2026-09-12 04:01,2026-09-12 04:36,RAYSOLUSDT,LONG,gainer,gainer,1h,5,,,1.7327,1.6862,256.99,-2.68,-13.42,-34.48,"gainer underwater time-cut (held 35m, rule >=35m, -13% margin)"
+2026-09-12 04:16,2026-09-12 04:51,我踏马来了USDT,LONG,gainer,gainer,1h,5,,,0.014111,0.013847,256.91,-1.87,-9.5,-24.4,"gainer underwater time-cut (held 35m, rule >=35m, -9% margin)"
+2026-09-11 16:06,2026-09-12 06:01,ERAUSDT,SHORT,strategy,Parabolic SAR,4h,3,17,,0.0579,0.0585,276.7,-1.04,-3.11,-8.6,signal-flip
+2026-09-12 05:46,2026-09-12 06:34,PUNDIXUSDT,LONG,gainer-partial,gainer,1h,7,50%,14.285714285714286,0.1086,0.1125,,3.59,25.14,31.57,partial-gainer-first-rung
+2026-09-12 05:46,2026-09-12 06:59,PUNDIXUSDT,LONG,gainer,gainer,1h,7,,,0.1086,0.1075,125.59,-1.01,-7.73,-9.71,special stop +0% margin (ladder)
+2026-09-11 13:41,2026-09-12 08:05,VTHOUSDT,LONG,strategy,Awesome Oscillator,4h,3,13,,0.000565,0.000764,261.2,35.22,105.13,274.61,normal TP +100% margin
+2026-09-12 08:12,2026-09-12 09:38,LSKUSDT,LONG,strategy,Awesome Oscillator,4h,5,17,,0.1956,0.2053,279.24,4.96,24.8,69.24,ladder-stop
+2026-09-10 02:12,2026-09-12 14:00,RESOLVUSDT,SHORT,strategy,MACD (12/26/9),4h,3,9,,0.01811,0.01789,289.06,1.21,3.53,10.2,signal-flip
+2026-09-12 13:00,2026-09-12 14:16,我踏马来了USDT,LONG,gainer-partial,gainer,1h,5,50%,20.0,0.014839,0.015583,,5.01,25.07,35.85,partial-gainer-first-rung
+2026-09-12 13:47,2026-09-12 14:45,TAUSDT,LONG,gainer,gainer,1h,5,,,0.05952,0.05881,285.95,-1.19,-6.05,-17.3,"gainer underwater time-cut (held 57m, rule >=35m, -6% margin)"
+2026-09-12 13:00,2026-09-12 17:09,我踏马来了USDT,LONG,gainer,gainer,1h,5,,,0.014839,0.016278,143.01,9.7,48.12,68.82,special stop +50% margin (ladder)
+2026-09-12 09:45,2026-09-12 18:55,FLOCKUSDT,LONG,strategy,Parabolic SAR,4h,3,13,,0.0603,0.0805,286.45,33.5,100.5,287.87,normal TP +100% margin
